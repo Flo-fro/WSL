@@ -1,4 +1,6 @@
 # Welcome to the Windows Subsystem for Linux (WSL) repository
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2FWSL.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2FWSL?ref=badge_shield)
+
 
 <p align="center">
   <img src="./Images/Square44x44Logo.targetsize-256.png" alt="WSL logo"/>
@@ -47,3 +49,6 @@ This project may contain trademarks or logos for projects, products, or services
 The application logs basic diagnostic data (telemetry). For more information on privacy and what we collect, see our [data and privacy documentation](DATA_AND_PRIVACY.md).
 
 The software may collect information about you and your use of the software and send it to Microsoft. Microsoft may use this information to provide services and improve our products and services. You may turn off the telemetry as described in the repository. There are also some features in the software that may enable you and Microsoft to collect data from users of your applications. If you use these features, you must comply with applicable law, including providing appropriate notices to users of your applications together with a copy of Microsoft’s privacy statement. Our privacy statement is located at https://go.microsoft.com/fwlink/?LinkID=824704. You can learn more about data collection and use in the help documentation and our privacy statement. Your use of the software operates as your consent to these practices.
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FFlo-fro%2FWSL.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2FFlo-fro%2FWSL?ref=badge_large)
